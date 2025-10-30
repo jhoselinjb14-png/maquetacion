@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Maquetaciones - Práctica</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =================  LAYOUT 1 ================= -->
+  <section class="example layout-1" aria-label="Maquetación 1">
+    <div class="inner">
+      <div class="panel">
+        <div class="label">1. Maquetación - cabecera con banner y sidebar (logo/login/form), nav superior con cajas, aside-article-aside</div>
+
+        <!-- NAV -->
+        <nav class="nav section-wrap" aria-label="Navegación">
+          <div class="nav-row">
+            <div class="nav-item">box</div>
+            <div class="nav-item">box</div>
+            <div class="nav-item">box</div>
+            <div class="nav-item">box</div>
+            <div class="nav-item">box</div>
+          </div>
+        </nav>
+
+        <!-- HEADER -->
+        <header class="header section-wrap">
+          <div>
+            <div class="label small">banner</div>
+            <div class="banner">BANNER (800)</div>
+          </div>
+
+          <aside class="header-right">
+            <div class="logo">logo</div>
+            <div class="login">login</div>
+            <div class="form">form</div>
+          </aside>
+        </header>
+
+        <!-- MAIN -->
+        <main class="main section-wrap">
+          <aside class="aside-box">aside left (200)</aside>
+          <article class="article">article (500)</article>
+          <aside class="aside-box">aside right</aside>
+        </main>
+
+        <footer class="section-wrap">
+          <div class="small muted">footer (50)</div>
+        </footer>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================  LAYOUT 2 ================= -->
+  <section class="example layout-2" aria-label="Maquetación 2">
+    <div class="inner">
+      <div class="panel">
+        <div class="label">2. Maquetación - nav superior con cajas, header con zona principal y columna de widgets, main con contenido amplio y lateral</div>
+
+        <!-- NAV -->
+        <nav class="nav section-wrap" aria-label="Navegación">
+          <div class="top-nav">
+            <div class="box">nav box</div>
+            <div class="box">nav box</div>
+            <div class="box">nav box</div>
+            <div class="box">nav box</div>
+          </div>
+        </nav>
+
+        <!-- HEADER -->
+        <header class="header section-wrap">
+          <div>
+            <div class="label small">header: contenido amplio</div>
+            <div class="box" style="min-height:120px">Contenido principal del header</div>
+          </div>
+
+          <div class="header-right">
+            <div class="box" style="min-height:60px">widget 1</div>
+            <div class="box" style="min-height:120px">widget 2</div>
+          </div>
+        </header>
+
+        <!-- MAIN -->
+        <main class="main section-wrap">
+          <div class="box" style="min-height:200px">Contenido principal amplio (main)</div>
+          <div class="box" style="min-height:200px">Columna lateral</div>
+        </main>
+
+        <footer class="section-wrap">
+          <div class="small muted">footer</div>
+        </footer>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================  LAYOUT 3 ================= -->
+  <section class="example layout-3" aria-label="Maquetación 3">
+    <div class="inner">
+      <div class="panel">
+        <div class="label">3. Maquetación - header con logo/login apilado a la izquierda y banner a la derecha; nav con links; main con aside-left / article / aside-right</div>
+
+        <!-- HEADER -->
+        <header class="header section-wrap">
+          <div class="left-stack">
+            <div class="logo">logo</div>
+            <div class="login">login</div>
+          </div>
+
+          <div>
+            <div class="label small">banner</div>
+            <div class="banner">BANNER</div>
+          </div>
+        </header>
+
+        <!-- NAV -->
+        <nav class="nav section-wrap">
+          <div class="nav-row">
+            <div class="nav-item">link</div>
+            <div class="nav-item">link</div>
+            <div class="nav-item">link</div>
+            <div class="nav-item">link</div>
+            <div class="nav-item">link</div>
+          </div>
+        </nav>
+
+        <!-- MAIN -->
+        <main class="main section-wrap">
+          <aside class="aside-box">aside left</aside>
+          <article class="article">article</article>
+          <aside class="aside-box">aside right</aside>
+        </main>
+
+        <footer class="section-wrap">
+          <div class="small muted">footer</div>
+        </footer>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

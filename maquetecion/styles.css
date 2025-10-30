@@ -1,0 +1,185 @@
+/* ======= ESTILOS GENERALES ======= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #efefef;
+  color: #123;
+  line-height: 1.2;
+  padding: 30px;
+}
+
+.example {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 14px;
+  border: 6px solid #b22222; /* rojo exterior */
+  background: #fff;
+}
+
+.example > .inner {
+  border: 6px solid #1e90ff; /* azul intermedio */
+  padding: 10px;
+  background: #fafafa;
+}
+
+.panel {
+  border: 4px solid #2e8b57; /* verde interno */
+  padding: 10px;
+  background: #f6fff6;
+}
+
+/* ELEMENTOS COMUNES */
+header, nav, main, aside, article, footer {
+  display: block;
+}
+
+nav {
+  margin-bottom: 10px;
+}
+
+nav .nav-row {
+  display: flex;
+  gap: 10px;
+}
+
+nav .nav-item {
+  flex: 1;
+  padding: 12px;
+  text-align: center;
+  border: 2px solid #9fbfcc;
+  background: #f0f8ff;
+}
+
+footer {
+  height: 40px;
+  margin-top: 10px;
+  border-top: 2px solid #ccc;
+  padding-top: 6px;
+  text-align: center;
+  font-size: 0.95rem;
+  background: #f7f7ff;
+}
+
+.logo, .login, .form, .banner, .article, .aside-box, .box {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 2px dashed rgba(0,0,0,0.06);
+}
+
+.banner { min-height: 120px; }
+.article { min-height: 120px; }
+
+/* ======= LAYOUT 1 ======= */
+.layout-1 .nav .nav-row .nav-item { height: 50px; }
+
+.layout-1 .header {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.layout-1 .banner { min-height: 220px; }
+
+.layout-1 .header-right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.layout-1 .main {
+  display: grid;
+  grid-template-columns: 200px 1fr 200px;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+/* ======= LAYOUT 2 ======= */
+.layout-2 .header {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.layout-2 .header-right {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.layout-2 .main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.layout-2 .top-nav {
+  display: flex;
+  gap: 12px;
+}
+
+.layout-2 .top-nav .box {
+  flex: 1;
+  padding: 14px;
+}
+
+/* ======= LAYOUT 3 ======= */
+.layout-3 .header {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.layout-3 .left-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.layout-3 .main {
+  display: grid;
+  grid-template-columns: 220px 1fr 220px;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+/* ======= DECORACIÓN ======= */
+.section-wrap {
+  border: 3px solid #2e8b57;
+  padding: 8px;
+  background: #fff;
+}
+
+.label {
+  font-weight: 700;
+  color: #2b6b6b;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+.small { font-size: 0.85rem; color: #4b5563; }
+.muted { color: #6b7280; }
+
+/* ======= RESPONSIVE ======= */
+@media (max-width: 900px) {
+  .layout-1 .header,
+  .layout-2 .header,
+  .layout-3 .header,
+  .layout-1 .main,
+  .layout-2 .main,
+  .layout-3 .main {
+    grid-template-columns: 1fr;
+  }
+}
